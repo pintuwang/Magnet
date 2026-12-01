@@ -311,12 +311,6 @@
     ],
     "2027-01-15": [
         {
-            "trade_date": "2026-11-17",
-            "max_pain": 2.5,
-            "call_oi": 11660,
-            "put_oi": 2845
-        },
-        {
             "trade_date": "2026-11-18",
             "max_pain": 2.5,
             "call_oi": 11659,
@@ -369,6 +363,12 @@
             "max_pain": 2.5,
             "call_oi": 8432,
             "put_oi": 1688
+        },
+        {
+            "trade_date": "2026-12-01",
+            "max_pain": 2.5,
+            "call_oi": 10431,
+            "put_oi": 1743
         }
     ],
     "2026-10-16": [
@@ -435,12 +435,6 @@
     ],
     "2027-02-19": [
         {
-            "trade_date": "2026-11-17",
-            "max_pain": 2.0,
-            "call_oi": 868,
-            "put_oi": 171
-        },
-        {
             "trade_date": "2026-11-18",
             "max_pain": 2.0,
             "call_oi": 868,
@@ -493,15 +487,15 @@
             "max_pain": 2.5,
             "call_oi": 781,
             "put_oi": 163
+        },
+        {
+            "trade_date": "2026-12-01",
+            "max_pain": 2.0,
+            "call_oi": 973,
+            "put_oi": 163
         }
     ],
     "2026-12-18": [
-        {
-            "trade_date": "2026-11-17",
-            "max_pain": 2.0,
-            "call_oi": 994,
-            "put_oi": 229
-        },
         {
             "trade_date": "2026-11-18",
             "max_pain": 2.0,
@@ -555,6 +549,12 @@
             "max_pain": 2.0,
             "call_oi": 145,
             "put_oi": 240
+        },
+        {
+            "trade_date": "2026-12-01",
+            "max_pain": 2.0,
+            "call_oi": 1025,
+            "put_oi": 265
         }
     ],
     "2027-05-21": [
@@ -587,6 +587,12 @@
             "max_pain": 2.0,
             "call_oi": 152,
             "put_oi": 38
+        },
+        {
+            "trade_date": "2026-12-01",
+            "max_pain": 2.0,
+            "call_oi": 211,
+            "put_oi": 88
         }
     ]
 }
