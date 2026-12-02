@@ -1,21 +1,37 @@
 {
-    "last_update": "2026-12-02 19:38",
-    "spot": 1.59,
+    "last_update": "2026-12-03 01:12",
+    "spot": 1.64,
     "data": [
         {
+            "date": "2026-12-18",
+            "max_pain": 2.0,
+            "call_oi": 1033,
+            "put_oi": 264,
+            "pc_ratio": 0.2556,
+            "is_monthly": true
+        },
+        {
             "date": "2027-01-15",
-            "max_pain": 5.0,
-            "call_oi": 3707,
-            "put_oi": 746,
-            "pc_ratio": 0.2012,
+            "max_pain": 2.5,
+            "call_oi": 10450,
+            "put_oi": 1592,
+            "pc_ratio": 0.1523,
             "is_monthly": true
         },
         {
             "date": "2027-02-19",
-            "max_pain": 5.0,
-            "call_oi": 94,
-            "put_oi": 8,
-            "pc_ratio": 0.0851,
+            "max_pain": 2.0,
+            "call_oi": 2438,
+            "put_oi": 163,
+            "pc_ratio": 0.0669,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-05-21",
+            "max_pain": 2.0,
+            "call_oi": 483,
+            "put_oi": 88,
+            "pc_ratio": 0.1822,
             "is_monthly": true
         }
     ]
