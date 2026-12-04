@@ -1,21 +1,69 @@
 {
-    "last_update": "2026-12-04 18:53",
-    "spot": 57.18,
+    "last_update": "2026-12-05 05:23",
+    "spot": 51.43,
     "data": [
         {
+            "date": "2026-12-04",
+            "max_pain": 47.5,
+            "call_oi": 3007,
+            "put_oi": 1464,
+            "pc_ratio": 0.4869,
+            "is_monthly": false
+        },
+        {
+            "date": "2026-12-11",
+            "max_pain": 50.0,
+            "call_oi": 1823,
+            "put_oi": 1095,
+            "pc_ratio": 0.6007,
+            "is_monthly": false
+        },
+        {
+            "date": "2026-12-18",
+            "max_pain": 60.0,
+            "call_oi": 12488,
+            "put_oi": 6807,
+            "pc_ratio": 0.5451,
+            "is_monthly": true
+        },
+        {
+            "date": "2026-12-24",
+            "max_pain": 50.0,
+            "call_oi": 636,
+            "put_oi": 440,
+            "pc_ratio": 0.6918,
+            "is_monthly": false
+        },
+        {
+            "date": "2026-12-31",
+            "max_pain": 49.0,
+            "call_oi": 419,
+            "put_oi": 168,
+            "pc_ratio": 0.401,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-08",
+            "max_pain": 40.0,
+            "call_oi": 26,
+            "put_oi": 31,
+            "pc_ratio": 1.1923,
+            "is_monthly": false
+        },
+        {
             "date": "2027-01-15",
-            "max_pain": 145.0,
-            "call_oi": 112,
-            "put_oi": 221,
-            "pc_ratio": 1.9732,
+            "max_pain": 35.0,
+            "call_oi": 23533,
+            "put_oi": 34301,
+            "pc_ratio": 1.4576,
             "is_monthly": true
         },
         {
             "date": "2027-03-19",
-            "max_pain": 130.0,
-            "call_oi": 15,
-            "put_oi": 91,
-            "pc_ratio": 6.0667,
+            "max_pain": 65.0,
+            "call_oi": 8234,
+            "put_oi": 2638,
+            "pc_ratio": 0.3204,
             "is_monthly": true
         }
     ]
