@@ -1,77 +1,21 @@
 {
-    "last_update": "2026-12-04 05:17",
+    "last_update": "2026-12-04 18:56",
     "spot": 14.78,
     "data": [
         {
-            "date": "2026-12-04",
-            "max_pain": 14.0,
-            "call_oi": 29474,
-            "put_oi": 11105,
-            "pc_ratio": 0.3768,
-            "is_monthly": false
-        },
-        {
-            "date": "2026-12-11",
-            "max_pain": 14.5,
-            "call_oi": 5283,
-            "put_oi": 2215,
-            "pc_ratio": 0.4193,
-            "is_monthly": false
-        },
-        {
             "date": "2026-12-18",
-            "max_pain": 15.0,
-            "call_oi": 84903,
-            "put_oi": 28288,
-            "pc_ratio": 0.3332,
+            "max_pain": 47.5,
+            "call_oi": 0,
+            "put_oi": 58,
+            "pc_ratio": null,
             "is_monthly": true
-        },
-        {
-            "date": "2026-12-24",
-            "max_pain": 14.5,
-            "call_oi": 4560,
-            "put_oi": 1449,
-            "pc_ratio": 0.3178,
-            "is_monthly": false
-        },
-        {
-            "date": "2026-12-31",
-            "max_pain": 14.5,
-            "call_oi": 1625,
-            "put_oi": 335,
-            "pc_ratio": 0.2062,
-            "is_monthly": false
-        },
-        {
-            "date": "2027-01-08",
-            "max_pain": 17.0,
-            "call_oi": 40,
-            "put_oi": 109,
-            "pc_ratio": 2.725,
-            "is_monthly": false
         },
         {
             "date": "2027-01-15",
-            "max_pain": 17.5,
-            "call_oi": 225519,
-            "put_oi": 38994,
-            "pc_ratio": 0.1729,
-            "is_monthly": true
-        },
-        {
-            "date": "2027-03-19",
-            "max_pain": 17.5,
-            "call_oi": 61262,
-            "put_oi": 25498,
-            "pc_ratio": 0.4162,
-            "is_monthly": true
-        },
-        {
-            "date": "2027-04-16",
-            "max_pain": 15.0,
-            "call_oi": 7213,
-            "put_oi": 3275,
-            "pc_ratio": 0.454,
+            "max_pain": 190.0,
+            "call_oi": 769,
+            "put_oi": 360,
+            "pc_ratio": 0.4681,
             "is_monthly": true
         }
     ]
