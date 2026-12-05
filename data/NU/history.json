@@ -1,15 +1,7 @@
 {
-    "last_update": "2026-12-05 05:23",
+    "last_update": "2026-12-05 11:16",
     "spot": 11.99,
     "data": [
-        {
-            "date": "2026-12-04",
-            "max_pain": 12.0,
-            "call_oi": 17953,
-            "put_oi": 9389,
-            "pc_ratio": 0.523,
-            "is_monthly": false
-        },
         {
             "date": "2026-12-11",
             "max_pain": 12.5,
@@ -21,7 +13,7 @@
         {
             "date": "2026-12-18",
             "max_pain": 12.5,
-            "call_oi": 478555,
+            "call_oi": 478566,
             "put_oi": 80785,
             "pc_ratio": 0.1688,
             "is_monthly": true
@@ -29,7 +21,7 @@
         {
             "date": "2026-12-24",
             "max_pain": 12.0,
-            "call_oi": 9206,
+            "call_oi": 9207,
             "put_oi": 5057,
             "pc_ratio": 0.5493,
             "is_monthly": false
@@ -38,16 +30,16 @@
             "date": "2026-12-31",
             "max_pain": 14.5,
             "call_oi": 2784,
-            "put_oi": 17868,
-            "pc_ratio": 6.4181,
+            "put_oi": 17869,
+            "pc_ratio": 6.4185,
             "is_monthly": false
         },
         {
             "date": "2027-01-08",
-            "max_pain": 12.0,
-            "call_oi": 433,
-            "put_oi": 366,
-            "pc_ratio": 0.8453,
+            "max_pain": 12.5,
+            "call_oi": 496,
+            "put_oi": 397,
+            "pc_ratio": 0.8004,
             "is_monthly": false
         },
         {
@@ -59,11 +51,19 @@
             "is_monthly": true
         },
         {
+            "date": "2027-01-22",
+            "max_pain": 12.5,
+            "call_oi": 2109,
+            "put_oi": 3,
+            "pc_ratio": 0.0014,
+            "is_monthly": false
+        },
+        {
             "date": "2027-02-19",
             "max_pain": 13.0,
-            "call_oi": 12650,
+            "call_oi": 12666,
             "put_oi": 4475,
-            "pc_ratio": 0.3538,
+            "pc_ratio": 0.3533,
             "is_monthly": true
         },
         {
