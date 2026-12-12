@@ -1,29 +1,21 @@
 {
-    "last_update": "2026-12-11 19:20",
-    "spot": 44.29,
+    "last_update": "2026-12-12 14:22",
+    "spot": 44.78,
     "data": [
-        {
-            "date": "2026-12-11",
-            "max_pain": 48.5,
-            "call_oi": 2841,
-            "put_oi": 1603,
-            "pc_ratio": 0.5642,
-            "is_monthly": false
-        },
         {
             "date": "2026-12-18",
             "max_pain": 51.0,
-            "call_oi": 12470,
-            "put_oi": 6341,
-            "pc_ratio": 0.5085,
+            "call_oi": 12514,
+            "put_oi": 6364,
+            "pc_ratio": 0.5086,
             "is_monthly": true
         },
         {
             "date": "2026-12-24",
-            "max_pain": 53.0,
-            "call_oi": 687,
+            "max_pain": 52.0,
+            "call_oi": 697,
             "put_oi": 539,
-            "pc_ratio": 0.7846,
+            "pc_ratio": 0.7733,
             "is_monthly": false
         },
         {
@@ -37,33 +29,33 @@
         {
             "date": "2027-01-08",
             "max_pain": 46.0,
-            "call_oi": 164,
+            "call_oi": 174,
             "put_oi": 112,
-            "pc_ratio": 0.6829,
+            "pc_ratio": 0.6437,
             "is_monthly": false
         },
         {
             "date": "2027-01-15",
             "max_pain": 35.0,
-            "call_oi": 23875,
+            "call_oi": 23910,
             "put_oi": 34321,
-            "pc_ratio": 1.4375,
+            "pc_ratio": 1.4354,
             "is_monthly": true
         },
         {
             "date": "2027-01-22",
             "max_pain": 45.0,
-            "call_oi": 64,
-            "put_oi": 50,
-            "pc_ratio": 0.7812,
+            "call_oi": 65,
+            "put_oi": 53,
+            "pc_ratio": 0.8154,
             "is_monthly": false
         },
         {
             "date": "2027-03-19",
             "max_pain": 65.0,
-            "call_oi": 9853,
+            "call_oi": 9856,
             "put_oi": 3025,
-            "pc_ratio": 0.307,
+            "pc_ratio": 0.3069,
             "is_monthly": true
         }
     ]
