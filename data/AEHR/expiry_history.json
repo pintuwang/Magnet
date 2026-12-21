@@ -745,12 +745,6 @@
     ],
     "2027-01-15": [
         {
-            "trade_date": "2026-12-08",
-            "max_pain": 35.0,
-            "call_oi": 23561,
-            "put_oi": 34471
-        },
-        {
             "trade_date": "2026-12-09",
             "max_pain": 35.0,
             "call_oi": 23712,
@@ -803,6 +797,12 @@
             "max_pain": 35.0,
             "call_oi": 24223,
             "put_oi": 34377
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 35.0,
+            "call_oi": 24166,
+            "put_oi": 35545
         }
     ],
     "2026-09-04": [
@@ -1365,12 +1365,6 @@
     ],
     "2027-03-19": [
         {
-            "trade_date": "2026-12-08",
-            "max_pain": 65.0,
-            "call_oi": 8287,
-            "put_oi": 2803
-        },
-        {
             "trade_date": "2026-12-09",
             "max_pain": 65.0,
             "call_oi": 8318,
@@ -1423,6 +1417,12 @@
             "max_pain": 65.0,
             "call_oi": 9830,
             "put_oi": 3068
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 65.0,
+            "call_oi": 10664,
+            "put_oi": 3358
         }
     ],
     "2026-11-06": [
@@ -1737,12 +1737,6 @@
     ],
     "2026-12-24": [
         {
-            "trade_date": "2026-12-08",
-            "max_pain": 50.0,
-            "call_oi": 647,
-            "put_oi": 459
-        },
-        {
             "trade_date": "2026-12-09",
             "max_pain": 53.0,
             "call_oi": 652,
@@ -1795,15 +1789,15 @@
             "max_pain": 45.0,
             "call_oi": 852,
             "put_oi": 565
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 46.0,
+            "call_oi": 1845,
+            "put_oi": 890
         }
     ],
     "2026-12-31": [
-        {
-            "trade_date": "2026-12-08",
-            "max_pain": 50.0,
-            "call_oi": 494,
-            "put_oi": 260
-        },
         {
             "trade_date": "2026-12-09",
             "max_pain": 50.0,
@@ -1857,15 +1851,15 @@
             "max_pain": 45.0,
             "call_oi": 685,
             "put_oi": 298
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 50.0,
+            "call_oi": 1405,
+            "put_oi": 447
         }
     ],
     "2027-01-08": [
-        {
-            "trade_date": "2026-12-08",
-            "max_pain": 51.0,
-            "call_oi": 100,
-            "put_oi": 107
-        },
         {
             "trade_date": "2026-12-09",
             "max_pain": 46.0,
@@ -1919,15 +1913,15 @@
             "max_pain": 46.0,
             "call_oi": 373,
             "put_oi": 113
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 50.0,
+            "call_oi": 566,
+            "put_oi": 281
         }
     ],
     "2027-01-22": [
-        {
-            "trade_date": "2026-12-08",
-            "max_pain": 45.0,
-            "call_oi": 42,
-            "put_oi": 29
-        },
         {
             "trade_date": "2026-12-09",
             "max_pain": 45.0,
@@ -1981,6 +1975,12 @@
             "max_pain": 55.0,
             "call_oi": 84,
             "put_oi": 64
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 50.0,
+            "call_oi": 143,
+            "put_oi": 268
         }
     ],
     "2027-06-17": [
@@ -1989,6 +1989,28 @@
             "max_pain": 55.0,
             "call_oi": 1987,
             "put_oi": 1637
+        },
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 55.0,
+            "call_oi": 2090,
+            "put_oi": 1667
+        }
+    ],
+    "2027-01-29": [
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 55.0,
+            "call_oi": 106,
+            "put_oi": 91
+        }
+    ],
+    "2027-02-19": [
+        {
+            "trade_date": "2026-12-22",
+            "max_pain": 50.0,
+            "call_oi": 20,
+            "put_oi": 54
         }
     ]
 }
