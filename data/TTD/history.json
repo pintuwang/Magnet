@@ -1,5 +1,78 @@
 {
-    "last_update": "2026-12-26 09:58",
-    "spot": 15.33,
-    "data": []
+    "last_update": "2026-12-29 07:13",
+    "spot": 15.24,
+    "data": [
+        {
+            "date": "2026-12-31",
+            "max_pain": 15.0,
+            "call_oi": 9067,
+            "put_oi": 3171,
+            "pc_ratio": 0.3497,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-08",
+            "max_pain": 14.0,
+            "call_oi": 6693,
+            "put_oi": 987,
+            "pc_ratio": 0.1475,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-15",
+            "max_pain": 15.0,
+            "call_oi": 246445,
+            "put_oi": 36080,
+            "pc_ratio": 0.1464,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-01-22",
+            "max_pain": 14.5,
+            "call_oi": 1875,
+            "put_oi": 453,
+            "pc_ratio": 0.2416,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-29",
+            "max_pain": 14.0,
+            "call_oi": 871,
+            "put_oi": 468,
+            "pc_ratio": 0.5373,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-02-19",
+            "max_pain": 15.0,
+            "call_oi": 7044,
+            "put_oi": 1401,
+            "pc_ratio": 0.1989,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-03-19",
+            "max_pain": 17.5,
+            "call_oi": 64413,
+            "put_oi": 28420,
+            "pc_ratio": 0.4412,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-04-16",
+            "max_pain": 15.0,
+            "call_oi": 10242,
+            "put_oi": 4602,
+            "pc_ratio": 0.4493,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-06-17",
+            "max_pain": 15.0,
+            "call_oi": 19902,
+            "put_oi": 15252,
+            "pc_ratio": 0.7664,
+            "is_monthly": true
+        }
+    ]
 }

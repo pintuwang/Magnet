@@ -1,5 +1,78 @@
 {
-    "last_update": "2026-12-26 09:58",
-    "spot": 13.41,
-    "data": []
+    "last_update": "2026-12-29 07:12",
+    "spot": 13.23,
+    "data": [
+        {
+            "date": "2026-12-31",
+            "max_pain": 12.5,
+            "call_oi": 10780,
+            "put_oi": 14071,
+            "pc_ratio": 1.3053,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-08",
+            "max_pain": 12.5,
+            "call_oi": 6166,
+            "put_oi": 1818,
+            "pc_ratio": 0.2948,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-15",
+            "max_pain": 14.0,
+            "call_oi": 438776,
+            "put_oi": 220685,
+            "pc_ratio": 0.503,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-01-22",
+            "max_pain": 13.0,
+            "call_oi": 5600,
+            "put_oi": 1192,
+            "pc_ratio": 0.2129,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-01-29",
+            "max_pain": 12.0,
+            "call_oi": 2262,
+            "put_oi": 1981,
+            "pc_ratio": 0.8758,
+            "is_monthly": false
+        },
+        {
+            "date": "2027-02-19",
+            "max_pain": 13.0,
+            "call_oi": 40982,
+            "put_oi": 12989,
+            "pc_ratio": 0.3169,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-03-19",
+            "max_pain": 13.0,
+            "call_oi": 103511,
+            "put_oi": 97015,
+            "pc_ratio": 0.9372,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-04-16",
+            "max_pain": 13.0,
+            "call_oi": 41141,
+            "put_oi": 15134,
+            "pc_ratio": 0.3679,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-06-17",
+            "max_pain": 13.0,
+            "call_oi": 52123,
+            "put_oi": 43101,
+            "pc_ratio": 0.8269,
+            "is_monthly": true
+        }
+    ]
 }

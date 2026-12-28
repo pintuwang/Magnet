@@ -1,5 +1,22 @@
 {
-    "last_update": "2026-12-26 09:58",
-    "spot": 0.67,
-    "data": []
+    "last_update": "2026-12-29 07:12",
+    "spot": 0.6,
+    "data": [
+        {
+            "date": "2027-03-19",
+            "max_pain": 2.5,
+            "call_oi": 1478,
+            "put_oi": 52,
+            "pc_ratio": 0.0352,
+            "is_monthly": true
+        },
+        {
+            "date": "2027-06-17",
+            "max_pain": 2.5,
+            "call_oi": 492,
+            "put_oi": 0,
+            "pc_ratio": 0.0,
+            "is_monthly": true
+        }
+    ]
 }
