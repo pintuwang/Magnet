@@ -187,12 +187,6 @@
     ],
     "2027-03-19": [
         {
-            "trade_date": "2026-12-18",
-            "max_pain": 2.5,
-            "call_oi": 1478,
-            "put_oi": 50
-        },
-        {
             "trade_date": "2026-12-19",
             "max_pain": 2.5,
             "call_oi": 1478,
@@ -242,6 +236,12 @@
         },
         {
             "trade_date": "2026-12-31",
+            "max_pain": 2.5,
+            "call_oi": 1478,
+            "put_oi": 52
+        },
+        {
+            "trade_date": "2027-01-01",
             "max_pain": 2.5,
             "call_oi": 1478,
             "put_oi": 52
@@ -298,6 +298,12 @@
         },
         {
             "trade_date": "2026-12-31",
+            "max_pain": 2.5,
+            "call_oi": 492,
+            "put_oi": 0
+        },
+        {
+            "trade_date": "2027-01-01",
             "max_pain": 2.5,
             "call_oi": 492,
             "put_oi": 0
