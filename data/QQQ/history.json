@@ -1,5 +1,5 @@
 {
-    "last_update": "2027-01-01 10:22",
+    "last_update": "2027-01-02 04:41",
     "spot": 662.52,
     "data": [
         {
@@ -45,7 +45,7 @@
         {
             "date": "2027-01-15",
             "max_pain": 666.0,
-            "call_oi": 1225602,
+            "call_oi": 1225641,
             "put_oi": 1288521,
             "pc_ratio": 1.0513,
             "is_monthly": true
